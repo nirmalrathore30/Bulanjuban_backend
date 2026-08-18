@@ -1,4 +1,5 @@
 HELP.md
+*.md
 .gradle
 .gradle-home/
 .gradle-local/
